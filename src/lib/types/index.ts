@@ -12,7 +12,7 @@ export interface Floorplan {
 export type ItemShape = 'rectangle' | 'l-shape';
 export type CutoutCorner = 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right';
 
-import type { CurrencyCode } from '$lib/utils/currency';
+import type { CurrencyCode } from '#lib/utils/currency.ts';
 
 export interface ItemImage {
 	id: string;
@@ -56,7 +56,7 @@ export interface Project {
 	activeBranchId?: string | null;
 	defaultBranchId?: string | null;
 	currency: CurrencyCode;
-	gridSize: number; // Grid size in pixels
+	gridSize: number; // Grid size in cm
 	isLocal?: boolean; // true if stored only in IndexedDB
 }
 
