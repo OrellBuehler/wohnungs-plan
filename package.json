@@ -83,7 +83,7 @@
 		"undici": "^7.29.0"
 	},
 	"dependencies": {
-		"@modelcontextprotocol/sdk": "^1.32.2",
+		"@modelcontextprotocol/sdk": "^1.32.3",
 		"@tanstack/svelte-table": "^9.3.2",
 		"@tanstack/table-core": "^9.3.1",
 		"bcrypt": "^6.0.0",
